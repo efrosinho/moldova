@@ -1,0 +1,4530 @@
+[
+  {
+    "nume": "Virgiliu Postolachi",
+    "sofaScoreId": 901913,
+    "rezumat3Luni": {
+      "totalMeciuri": 6,
+      "totalMinute": 34,
+      "medieNota": "6.70",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16433600,
+        "data": "03 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "FC Universitatea Cluj",
+        "echipaOaspete": "Nyiregyháza Spartacus",
+        "scor": "0 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15698599,
+        "data": "23 mai 2026",
+        "competitie": "SuperLiga, Championship round",
+        "echipaGazda": "FC Universitatea Cluj",
+        "echipaOaspete": "FC Dinamo București",
+        "scor": "1 - 1",
+        "minuteJucate": 34,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15698610,
+        "data": "17 mai 2026",
+        "competitie": "SuperLiga, Championship round",
+        "echipaGazda": "Universitatea Craiova",
+        "echipaOaspete": "FC Universitatea Cluj",
+        "scor": "5 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16060850,
+        "data": "13 mai 2026",
+        "competitie": "Cupa României Betano",
+        "echipaGazda": "FC Universitatea Cluj",
+        "echipaOaspete": "Universitatea Craiova",
+        "scor": "5 - 6",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Petru Popescu",
+    "sofaScoreId": 1128400,
+    "rezumat3Luni": {
+      "totalMeciuri": 13,
+      "totalMinute": 428,
+      "medieNota": "6.47",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 31,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 90,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 74,
+        "nota": "5.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 71,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 72,
+        "nota": "7.5",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Alexandru Boiciuc",
+    "sofaScoreId": 993881,
+    "rezumat3Luni": {
+      "totalMeciuri": 4,
+      "totalMinute": 180,
+      "medieNota": "6.80",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16607993,
+        "data": "01 aug. 2026",
+        "competitie": "Liga II",
+        "echipaGazda": "FC Bihor Oradea",
+        "echipaOaspete": "AFC Unirea 04 Slobozia",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16515951,
+        "data": "14 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Kety Emmi Bistrica",
+        "echipaOaspete": "FC Bihor Oradea",
+        "scor": "0 - 4",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16489078,
+        "data": "12 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "NK Varaždin",
+        "echipaOaspete": "FC Bihor Oradea",
+        "scor": "3 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15737576,
+        "data": "16 mai 2026",
+        "competitie": "Liga 2, Promotion Round",
+        "echipaGazda": "FC Corvinul Hunedoara",
+        "echipaOaspete": "FC Bihor Oradea",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "7.0",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Nicolae Rotaru",
+    "sofaScoreId": 1517312,
+    "rezumat3Luni": {
+      "totalMeciuri": 12,
+      "totalMinute": 184,
+      "medieNota": "7.10",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 22,
+        "nota": "7.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 25,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 33,
+        "nota": "7.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 65,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 21,
+        "nota": "8.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16260138,
+        "data": "04 iun. 2026",
+        "competitie": "U21 Friendly Games",
+        "echipaGazda": "Moldova U21",
+        "echipaOaspete": "Malta U21",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 18,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Sergiu Perciun",
+    "sofaScoreId": 1592970,
+    "rezumat3Luni": {
+      "totalMeciuri": 6,
+      "totalMinute": 0,
+      "medieNota": "N/A",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16456084,
+        "data": "02 aug. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Ascoli",
+        "echipaOaspete": "Lazio",
+        "scor": "1 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16456082,
+        "data": "26 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Frosinone",
+        "echipaOaspete": "Ascoli",
+        "scor": "1 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 13980060,
+        "data": "17 mai 2026",
+        "competitie": "Serie A",
+        "echipaGazda": "Cagliari",
+        "echipaOaspete": "Torino",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14068790,
+        "data": "16 mai 2026",
+        "competitie": "Primavera 1",
+        "echipaGazda": "Milan U20",
+        "echipaOaspete": "Torino U20",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Vadim Rață",
+    "sofaScoreId": 98082,
+    "rezumat3Luni": {
+      "totalMeciuri": 5,
+      "totalMinute": 422,
+      "medieNota": "6.42",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16403829,
+        "data": "31 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Argeș Pitești",
+        "echipaOaspete": "FK Csíkszereda Miercurea Ciuc",
+        "scor": "1 - 0",
+        "minuteJucate": 70,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403836,
+        "data": "24 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Argeș Pitești",
+        "echipaOaspete": "FC Petrolul Ploiești",
+        "scor": "1 - 0",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403845,
+        "data": "17 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FCSB",
+        "echipaOaspete": "FC Argeș Pitești",
+        "scor": "2 - 0",
+        "minuteJucate": 90,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15698598,
+        "data": "22 mai 2026",
+        "competitie": "SuperLiga, Championship round",
+        "echipaGazda": "CFR 1907 Cluj",
+        "echipaOaspete": "FC Argeș Pitești",
+        "scor": "1 - 1",
+        "minuteJucate": 89,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15698588,
+        "data": "15 mai 2026",
+        "competitie": "SuperLiga, Championship round",
+        "echipaGazda": "FC Argeș Pitești",
+        "echipaOaspete": "FC Rapid București",
+        "scor": "2 - 2",
+        "minuteJucate": 83,
+        "nota": "5.9",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ștefan Bodișteanu",
+    "sofaScoreId": 999025,
+    "rezumat3Luni": {
+      "totalMeciuri": 7,
+      "totalMinute": 200,
+      "medieNota": "6.64",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16403822,
+        "data": "03 aug. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Universitatea Cluj",
+        "echipaOaspete": "FC Botoșani",
+        "scor": "2 - 1",
+        "minuteJucate": 20,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403840,
+        "data": "27 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Botoșani",
+        "echipaOaspete": "FC Rapid București",
+        "scor": "1 - 1",
+        "minuteJucate": 15,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403828,
+        "data": "17 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Voluntari",
+        "echipaOaspete": "FC Botoșani",
+        "scor": "2 - 2",
+        "minuteJucate": 15,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16203912,
+        "data": "24 mai 2026",
+        "competitie": "Super Liga, Europe Playoffs",
+        "echipaGazda": "FCSB",
+        "echipaOaspete": "FC Botoșani",
+        "scor": "4 - 3",
+        "minuteJucate": 60,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15689824,
+        "data": "16 mai 2026",
+        "competitie": "SuperLiga, Relegation round",
+        "echipaGazda": "FK Csíkszereda Miercurea Ciuc",
+        "echipaOaspete": "FC Botoșani",
+        "scor": "2 - 0",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Victor Stina",
+    "sofaScoreId": 933031,
+    "rezumat3Luni": {
+      "totalMeciuri": 7,
+      "totalMinute": 62,
+      "medieNota": "7.15",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16351426,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Noah",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16589028,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Politehnica",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "0 - 2",
+        "minuteJucate": 25,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16351124,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Noah",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484972,
+        "data": "18 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Real Sireti",
+        "scor": "1 - 1",
+        "minuteJucate": 37,
+        "nota": "7.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411015,
+        "data": "12 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "4 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Dănilă Forov",
+    "sofaScoreId": 1142381,
+    "rezumat3Luni": {
+      "totalMeciuri": 15,
+      "totalMinute": 586,
+      "medieNota": "6.86",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585838,
+        "data": "06 aug. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC St. Gallen 1879",
+        "scor": "1 - 3",
+        "minuteJucate": 69,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585676,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "1 - 5",
+        "minuteJucate": 62,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16350385,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "Maccabi Tel Aviv",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "1 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585675,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16350370,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "Maccabi Tel Aviv",
+        "scor": "0 - 5",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 38,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343099,
+        "data": "16 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "NK Aluminij Kidričevo",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "0 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411015,
+        "data": "12 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "4 - 2",
+        "minuteJucate": 84,
+        "nota": "6.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343097,
+        "data": "09 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "NK Aluminij Kidričevo",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363388,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Politehnica",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "0 - 0",
+        "minuteJucate": 63,
+        "nota": "6.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363386,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Real Sireti",
+        "scor": "3 - 0",
+        "minuteJucate": 90,
+        "nota": "8.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16176641,
+        "data": "23 mai 2026",
+        "competitie": "Cupa Moldovei",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "2 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525826,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Milsami Orhei",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "7.4",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Victor Bogaciuc",
+    "sofaScoreId": 932722,
+    "rezumat3Luni": {
+      "totalMeciuri": 7,
+      "totalMinute": 276,
+      "medieNota": "7.10",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 6,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 90,
+        "nota": "7.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 90,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ștefan Bâtca",
+    "sofaScoreId": 1511111,
+    "rezumat3Luni": {
+      "totalMeciuri": 10,
+      "totalMinute": 173,
+      "medieNota": "6.72",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585678,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Dacia Buiucani",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "0 - 4",
+        "minuteJucate": 27,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16351426,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Noah",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16589028,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Politehnica",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "0 - 2",
+        "minuteJucate": 25,
+        "nota": "6.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16351124,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Noah",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484972,
+        "data": "18 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Real Sireti",
+        "scor": "1 - 1",
+        "minuteJucate": 14,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411015,
+        "data": "12 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "4 - 2",
+        "minuteJucate": 48,
+        "nota": "6.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363392,
+        "data": "05 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Bălți",
+        "scor": "3 - 0",
+        "minuteJucate": 59,
+        "nota": "8.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14019268,
+        "data": "16 mai 2026",
+        "competitie": "NB I",
+        "echipaGazda": "Ferencváros TC",
+        "echipaOaspete": "Zalaegerszegi TE",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Teodor Lungu",
+    "sofaScoreId": 1110526,
+    "rezumat3Luni": {
+      "totalMeciuri": 6,
+      "totalMinute": 118,
+      "medieNota": "6.73",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16403839,
+        "data": "31 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "SC Oțelul Galați",
+        "echipaOaspete": "FC Dinamo București",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403843,
+        "data": "24 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "UTA Arad",
+        "echipaOaspete": "SC Oțelul Galați",
+        "scor": "2 - 2",
+        "minuteJucate": 12,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403832,
+        "data": "18 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "SC Oțelul Galați",
+        "echipaOaspete": "CFR 1907 Cluj",
+        "scor": "2 - 1",
+        "minuteJucate": 27,
+        "nota": "7.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15689825,
+        "data": "11 mai 2026",
+        "competitie": "SuperLiga, Relegation round",
+        "echipaGazda": "FCSB",
+        "echipaOaspete": "AFC Unirea 04 Slobozia",
+        "scor": "0 - 0",
+        "minuteJucate": 79,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Dan Pușcaș",
+    "sofaScoreId": 1050779,
+    "rezumat3Luni": {
+      "totalMeciuri": 13,
+      "totalMinute": 423,
+      "medieNota": "7.18",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 50,
+        "nota": "7.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 46,
+        "nota": "6.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 68,
+        "nota": "7.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 90,
+        "nota": "8.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 79,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Nicky Cleșcenco",
+    "sofaScoreId": 1064125,
+    "rezumat3Luni": {
+      "totalMeciuri": 11,
+      "totalMinute": 215,
+      "medieNota": "6.80",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16361998,
+        "data": "09 aug. 2026",
+        "competitie": "Scottish Premiership",
+        "echipaGazda": "Kilmarnock",
+        "echipaOaspete": "Celtic",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16362150,
+        "data": "02 aug. 2026",
+        "competitie": "Scottish Premiership",
+        "echipaGazda": "St. Johnstone",
+        "echipaOaspete": "Kilmarnock",
+        "scor": "4 - 3",
+        "minuteJucate": 59,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264517,
+        "data": "25 iul. 2026",
+        "competitie": "League Cup, Group H",
+        "echipaGazda": "Peterhead",
+        "echipaOaspete": "Kilmarnock",
+        "scor": "5 - 4",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264513,
+        "data": "21 iul. 2026",
+        "competitie": "League Cup, Group H",
+        "echipaGazda": "Kilmarnock",
+        "echipaOaspete": "Hamilton Academical",
+        "scor": "1 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264512,
+        "data": "18 iul. 2026",
+        "competitie": "League Cup, Group H",
+        "echipaGazda": "Elgin City",
+        "echipaOaspete": "Kilmarnock",
+        "scor": "0 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264510,
+        "data": "14 iul. 2026",
+        "competitie": "League Cup, Group H",
+        "echipaGazda": "Kilmarnock",
+        "echipaOaspete": "Raith Rovers",
+        "scor": "4 - 2",
+        "minuteJucate": 90,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16322607,
+        "data": "04 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Linfield FC",
+        "echipaOaspete": "Kilmarnock",
+        "scor": "2 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16322616,
+        "data": "01 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Glentoran FC",
+        "echipaOaspete": "Kilmarnock",
+        "scor": "0 - 4",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15981452,
+        "data": "17 mai 2026",
+        "competitie": "Scottish Premiership, Relegation Round",
+        "echipaGazda": "Livingston",
+        "echipaOaspete": "Kilmarnock",
+        "scor": "1 - 4",
+        "minuteJucate": 66,
+        "nota": "7.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15981450,
+        "data": "12 mai 2026",
+        "competitie": "Scottish Premiership, Relegation Round",
+        "echipaGazda": "Kilmarnock",
+        "echipaOaspete": "Dundee FC",
+        "scor": "3 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ovidiu David",
+    "sofaScoreId": 1154677,
+    "rezumat3Luni": {
+      "totalMeciuri": 13,
+      "totalMinute": 462,
+      "medieNota": "6.94",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 90,
+        "nota": "7.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 50,
+        "nota": "7.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 90,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 33,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 90,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 71,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 38,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ion Cărăruș",
+    "sofaScoreId": 886921,
+    "rezumat3Luni": {
+      "totalMeciuri": 3,
+      "totalMinute": 231,
+      "medieNota": "6.80",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16403820,
+        "data": "25 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FCV Farul Constanța",
+        "echipaOaspete": "FC Corvinul Hunedoara",
+        "scor": "2 - 0",
+        "minuteJucate": 51,
+        "nota": "5.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403819,
+        "data": "20 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Corvinul Hunedoara",
+        "echipaOaspete": "FK Csíkszereda Miercurea Ciuc",
+        "scor": "3 - 0",
+        "minuteJucate": 90,
+        "nota": "7.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15737576,
+        "data": "16 mai 2026",
+        "competitie": "Liga 2, Promotion Round",
+        "echipaGazda": "FC Corvinul Hunedoara",
+        "echipaOaspete": "FC Bihor Oradea",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "7.1",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Victor Ciumașu",
+    "sofaScoreId": 1101870,
+    "rezumat3Luni": {
+      "totalMeciuri": 10,
+      "totalMinute": 468,
+      "medieNota": "6.56",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585838,
+        "data": "06 aug. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC St. Gallen 1879",
+        "scor": "1 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585676,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "1 - 5",
+        "minuteJucate": 62,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585675,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "0 - 0",
+        "minuteJucate": 22,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 90,
+        "nota": "6.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411015,
+        "data": "12 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "4 - 2",
+        "minuteJucate": 84,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363388,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Politehnica",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363386,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Real Sireti",
+        "scor": "3 - 0",
+        "minuteJucate": 36,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525824,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "0 - 0",
+        "minuteJucate": 84,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Serghei Țurcan",
+    "sofaScoreId": 1598190,
+    "rezumat3Luni": {
+      "totalMeciuri": 8,
+      "totalMinute": 630,
+      "medieNota": "6.50",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585678,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Dacia Buiucani",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "0 - 4",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585673,
+        "data": "25 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "1 - 4",
+        "minuteJucate": 90,
+        "nota": "7.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484974,
+        "data": "18 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Dacia Buiucani",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "1 - 5",
+        "minuteJucate": 90,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411018,
+        "data": "12 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Milsami Orhei",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "0 - 1",
+        "minuteJucate": 90,
+        "nota": "5.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363391,
+        "data": "05 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Dacia Buiucani",
+        "echipaOaspete": "FC Real Sireti",
+        "scor": "3 - 0",
+        "minuteJucate": 90,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 90,
+        "nota": "5.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525824,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Vladimir Fratea",
+    "sofaScoreId": 1174380,
+    "rezumat3Luni": {
+      "totalMeciuri": 0,
+      "totalMinute": 0,
+      "medieNota": "N/A",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": []
+  },
+  {
+    "nume": "Leonard Saca",
+    "sofaScoreId": 1567298,
+    "rezumat3Luni": {
+      "totalMeciuri": 2,
+      "totalMinute": 0,
+      "medieNota": "N/A",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Daniel Dumbrăvanu",
+    "sofaScoreId": 939306,
+    "rezumat3Luni": {
+      "totalMeciuri": 4,
+      "totalMinute": 360,
+      "medieNota": "6.35",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16403824,
+        "data": "08 aug. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Dinamo București",
+        "echipaOaspete": "FC Voluntari",
+        "scor": "4 - 0",
+        "minuteJucate": 90,
+        "nota": "5.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403835,
+        "data": "01 aug. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Voluntari",
+        "echipaOaspete": "UTA Arad",
+        "scor": "1 - 0",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403825,
+        "data": "27 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "CFR 1907 Cluj",
+        "echipaOaspete": "FC Voluntari",
+        "scor": "5 - 0",
+        "minuteJucate": 90,
+        "nota": "5.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16403828,
+        "data": "17 iul. 2026",
+        "competitie": "Superliga",
+        "echipaGazda": "FC Voluntari",
+        "echipaOaspete": "FC Botoșani",
+        "scor": "2 - 2",
+        "minuteJucate": 90,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Vladislav Baboglo",
+    "sofaScoreId": 926993,
+    "rezumat3Luni": {
+      "totalMeciuri": 9,
+      "totalMinute": 360,
+      "medieNota": "7.83",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16412896,
+        "data": "01 aug. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kryvbas Kryvyi Rih",
+        "echipaOaspete": "Karpaty Lviv",
+        "scor": "1 - 4",
+        "minuteJucate": 90,
+        "nota": "8.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16529312,
+        "data": "18 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Karpaty Lviv",
+        "echipaOaspete": "FK Željezničar",
+        "scor": "4 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16457327,
+        "data": "09 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "CFR 1907 Cluj",
+        "echipaOaspete": "Karpaty Lviv",
+        "scor": "1 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16412413,
+        "data": "03 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Karpaty Lviv",
+        "echipaOaspete": "Nyva Ternopil",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090457,
+        "data": "23 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Karpaty Lviv",
+        "echipaOaspete": "Zoria Luhansk",
+        "scor": "1 - 2",
+        "minuteJucate": 90,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090450,
+        "data": "17 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Karpaty Lviv",
+        "echipaOaspete": "NK Veres Rivne",
+        "scor": "2 - 0",
+        "minuteJucate": 90,
+        "nota": "9.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090434,
+        "data": "12 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kharkiv",
+        "echipaOaspete": "Karpaty Lviv",
+        "scor": "2 - 2",
+        "minuteJucate": 90,
+        "nota": "7.0",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Stephan Negru",
+    "sofaScoreId": 1413159,
+    "rezumat3Luni": {
+      "totalMeciuri": 4,
+      "totalMinute": 147,
+      "medieNota": "6.65",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16392887,
+        "data": "08 aug. 2026",
+        "competitie": "EFL Cup",
+        "echipaGazda": "Cardiff City",
+        "echipaOaspete": "Swindon Town",
+        "scor": "3 - 2",
+        "minuteJucate": 90,
+        "nota": "7.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16303084,
+        "data": "28 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Swindon Town",
+        "echipaOaspete": "Leyton Orient",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16288819,
+        "data": "25 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Swindon Town",
+        "echipaOaspete": "Bristol City",
+        "scor": "1 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16435775,
+        "data": "18 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Crystal Palace",
+        "echipaOaspete": "Swindon Town",
+        "scor": "5 - 1",
+        "minuteJucate": 57,
+        "nota": "6.3",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Mihail Gherasimencov",
+    "sofaScoreId": 1513810,
+    "rezumat3Luni": {
+      "totalMeciuri": 9,
+      "totalMinute": 212,
+      "medieNota": "6.76",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 15171615,
+        "data": "26 iul. 2026",
+        "competitie": "MLS",
+        "echipaGazda": "Minnesota United",
+        "echipaOaspete": "Vancouver Whitecaps",
+        "scor": "0 - 0",
+        "minuteJucate": 79,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15171590,
+        "data": "23 iul. 2026",
+        "competitie": "MLS",
+        "echipaGazda": "FC Cincinnati",
+        "echipaOaspete": "Vancouver Whitecaps",
+        "scor": "4 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16177629,
+        "data": "14 iul. 2026",
+        "competitie": "Canadian Championship",
+        "echipaGazda": "Cavalry FC",
+        "echipaOaspete": "Vancouver Whitecaps",
+        "scor": "1 - 1",
+        "minuteJucate": 14,
+        "nota": "7.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16177625,
+        "data": "09 iul. 2026",
+        "competitie": "Canadian Championship",
+        "echipaGazda": "Vancouver Whitecaps",
+        "echipaOaspete": "Cavalry FC",
+        "scor": "4 - 1",
+        "minuteJucate": 82,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15171580,
+        "data": "24 mai 2026",
+        "competitie": "MLS",
+        "echipaGazda": "San Diego FC",
+        "echipaOaspete": "Vancouver Whitecaps",
+        "scor": "2 - 4",
+        "minuteJucate": 14,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15171566,
+        "data": "17 mai 2026",
+        "competitie": "MLS",
+        "echipaGazda": "Houston Dynamo",
+        "echipaOaspete": "Vancouver Whitecaps",
+        "scor": "1 - 0",
+        "minuteJucate": 23,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15171547,
+        "data": "14 mai 2026",
+        "competitie": "MLS",
+        "echipaGazda": "FC Dallas",
+        "echipaOaspete": "Vancouver Whitecaps",
+        "scor": "2 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ioan-Călin Revenco",
+    "sofaScoreId": 913145,
+    "rezumat3Luni": {
+      "totalMeciuri": 3,
+      "totalMinute": 0,
+      "medieNota": "N/A",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16376595,
+        "data": "24 iun. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Dukla Banská Bystrica",
+        "echipaOaspete": "1. FC Tatran Prešov",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ștefan Mihail",
+    "sofaScoreId": 1123592,
+    "rezumat3Luni": {
+      "totalMeciuri": 9,
+      "totalMinute": 540,
+      "medieNota": "7.13",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 15462282,
+        "data": "07 aug. 2026",
+        "competitie": "Super League",
+        "echipaGazda": "Lokomotiv Tashkent",
+        "echipaOaspete": "Dinamo Samarqand",
+        "scor": "2 - 1",
+        "minuteJucate": 90,
+        "nota": "7.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15462276,
+        "data": "03 aug. 2026",
+        "competitie": "Super League",
+        "echipaGazda": "Dinamo Samarqand",
+        "echipaOaspete": "Neftchi Fergana",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "7.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15462266,
+        "data": "29 iul. 2026",
+        "competitie": "Super League",
+        "echipaGazda": "Dinamo Samarqand",
+        "echipaOaspete": "FK Kokand 1912",
+        "scor": "3 - 2",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15462257,
+        "data": "23 iul. 2026",
+        "competitie": "Super League",
+        "echipaGazda": "Surkhon Termez",
+        "echipaOaspete": "Dinamo Samarqand",
+        "scor": "1 - 2",
+        "minuteJucate": 90,
+        "nota": "7.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15462247,
+        "data": "18 iul. 2026",
+        "competitie": "Super League",
+        "echipaGazda": "PFK Qizilqum",
+        "echipaOaspete": "Dinamo Samarqand",
+        "scor": "1 - 2",
+        "minuteJucate": 90,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16176641,
+        "data": "23 mai 2026",
+        "competitie": "Cupa Moldovei",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "2 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Sergiu Plătică",
+    "sofaScoreId": 883484,
+    "rezumat3Luni": {
+      "totalMeciuri": 11,
+      "totalMinute": 499,
+      "medieNota": "6.76",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 90,
+        "nota": "7.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 50,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 62,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 33,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 84,
+        "nota": "7.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 90,
+        "nota": "7.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ion Borș",
+    "sofaScoreId": 1083666,
+    "rezumat3Luni": {
+      "totalMeciuri": 6,
+      "totalMinute": 265,
+      "medieNota": "6.97",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 90,
+        "nota": "7.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 85,
+        "nota": "7.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Daniel Tonică",
+    "sofaScoreId": 1845499,
+    "rezumat3Luni": {
+      "totalMeciuri": 2,
+      "totalMinute": 90,
+      "medieNota": "6.80",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16260138,
+        "data": "04 iun. 2026",
+        "competitie": "U21 Friendly Games",
+        "echipaGazda": "Moldova U21",
+        "echipaOaspete": "Malta U21",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14068790,
+        "data": "16 mai 2026",
+        "competitie": "Primavera 1",
+        "echipaGazda": "Milan U20",
+        "echipaOaspete": "Torino U20",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Cătălin Cucoș",
+    "sofaScoreId": 1397927,
+    "rezumat3Luni": {
+      "totalMeciuri": 13,
+      "totalMinute": 589,
+      "medieNota": "6.87",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 90,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "7.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 49,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 90,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 90,
+        "nota": "7.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Cristian Avram",
+    "sofaScoreId": 797143,
+    "rezumat3Luni": {
+      "totalMeciuri": 12,
+      "totalMinute": 270,
+      "medieNota": "7.13",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "7.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 90,
+        "nota": "7.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 90,
+        "nota": "6.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14530149,
+        "data": "23 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Araz Naxçıvan",
+        "echipaOaspete": "Zirə FK",
+        "scor": "3 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14530140,
+        "data": "15 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Araz Naxçıvan",
+        "echipaOaspete": "Kəpəz PFK",
+        "scor": "2 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Dumitru Celeadnic",
+    "sofaScoreId": 841968,
+    "rezumat3Luni": {
+      "totalMeciuri": 15,
+      "totalMinute": 875,
+      "medieNota": "6.86",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 15635673,
+        "data": "08 aug. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Altay Oskemen",
+        "echipaOaspete": "FC Kyzylzhar",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635663,
+        "data": "01 aug. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kyzylzhar",
+        "echipaOaspete": "FK Aktobe",
+        "scor": "3 - 1",
+        "minuteJucate": 90,
+        "nota": "7.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635661,
+        "data": "25 iul. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Zhetysu Taldykorgan",
+        "echipaOaspete": "FC Kyzylzhar",
+        "scor": "1 - 2",
+        "minuteJucate": 90,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635653,
+        "data": "18 iul. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kyzylzhar",
+        "echipaOaspete": "FC Tobol",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635637,
+        "data": "04 iul. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kyzylzhar",
+        "echipaOaspete": "Yelimay Semey",
+        "scor": "0 - 1",
+        "minuteJucate": 11,
+        "nota": "6.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635621,
+        "data": "27 iun. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Yelimay Semey",
+        "echipaOaspete": "FC Kyzylzhar",
+        "scor": "2 - 0",
+        "minuteJucate": 90,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635624,
+        "data": "21 iun. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kyzylzhar",
+        "echipaOaspete": "Kairat Almaty",
+        "scor": "2 - 4",
+        "minuteJucate": 90,
+        "nota": "6.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635644,
+        "data": "17 iun. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Kairat Almaty",
+        "echipaOaspete": "FC Kyzylzhar",
+        "scor": "3 - 0",
+        "minuteJucate": 90,
+        "nota": "7.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635614,
+        "data": "13 iun. 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Tobol",
+        "echipaOaspete": "FC Kyzylzhar",
+        "scor": "2 - 0",
+        "minuteJucate": 54,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15632129,
+        "data": "28 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kyzylzhar",
+        "echipaOaspete": "Zhetysu Taldykorgan",
+        "scor": "3 - 2",
+        "minuteJucate": 90,
+        "nota": "6.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635605,
+        "data": "23 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FK Aktobe",
+        "echipaOaspete": "FC Kyzylzhar",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "8.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15635594,
+        "data": "17 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "FC Kyzylzhar",
+        "echipaOaspete": "Altay Oskemen",
+        "scor": "1 - 2",
+        "minuteJucate": 90,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16107322,
+        "data": "13 mai 2026",
+        "competitie": "Kazakhstan Cup",
+        "echipaGazda": "FK Zhenys",
+        "echipaOaspete": "FC Kyzylzhar",
+        "scor": "2 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Andrei Cojuhar",
+    "sofaScoreId": 922192,
+    "rezumat3Luni": {
+      "totalMeciuri": 6,
+      "totalMinute": 270,
+      "medieNota": "7.40",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16679757,
+        "data": "02 aug. 2026",
+        "competitie": "Kyrgyzstan Top Liga",
+        "echipaGazda": "Asia Talas",
+        "echipaOaspete": "Bars Karakol",
+        "scor": "2 - 2",
+        "minuteJucate": 90,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090454,
+        "data": "24 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "NK Veres Rivne",
+        "echipaOaspete": "FC Kharkiv",
+        "scor": "0 - 1",
+        "minuteJucate": 90,
+        "nota": "7.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090450,
+        "data": "17 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Karpaty Lviv",
+        "echipaOaspete": "NK Veres Rivne",
+        "scor": "2 - 0",
+        "minuteJucate": 90,
+        "nota": "7.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090421,
+        "data": "12 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "NK Veres Rivne",
+        "echipaOaspete": "FC Kryvbas Kryvyi Rih",
+        "scor": "1 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Emil Tîmbur",
+    "sofaScoreId": 588728,
+    "rezumat3Luni": {
+      "totalMeciuri": 14,
+      "totalMinute": 450,
+      "medieNota": "6.92",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585838,
+        "data": "06 aug. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC St. Gallen 1879",
+        "scor": "1 - 3",
+        "minuteJucate": 90,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585676,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "1 - 5",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16350385,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "Maccabi Tel Aviv",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "1 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585675,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16350370,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "Maccabi Tel Aviv",
+        "scor": "0 - 5",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343099,
+        "data": "16 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "NK Aluminij Kidričevo",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "0 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411015,
+        "data": "12 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "4 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343097,
+        "data": "09 iul. 2026",
+        "competitie": "UEFA Europa League, Qualification",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "NK Aluminij Kidričevo",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363388,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Politehnica",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363386,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Real Sireti",
+        "scor": "3 - 0",
+        "minuteJucate": 90,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174775,
+        "data": "09 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Armenia",
+        "echipaOaspete": "Moldova",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16174765,
+        "data": "05 iun. 2026",
+        "competitie": "Int. Friendly Games",
+        "echipaGazda": "Moldova",
+        "echipaOaspete": "Bulgaria",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16176641,
+        "data": "23 mai 2026",
+        "competitie": "Cupa Moldovei",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "2 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525826,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Milsami Orhei",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "0 - 0",
+        "minuteJucate": 90,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Mihail Caimacov",
+    "sofaScoreId": 884871,
+    "rezumat3Luni": {
+      "totalMeciuri": 0,
+      "totalMinute": 0,
+      "medieNota": "N/A",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": []
+  },
+  {
+    "nume": "Vitalie Damașcan",
+    "sofaScoreId": 856749,
+    "rezumat3Luni": {
+      "totalMeciuri": 6,
+      "totalMinute": 333,
+      "medieNota": "6.25",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16362407,
+        "data": "05 aug. 2026",
+        "competitie": "League Cup, Premier, Group B",
+        "echipaGazda": "Hapoel Ramat Gan Givataim",
+        "echipaOaspete": "Hapoel Jerusalem",
+        "scor": "2 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16362411,
+        "data": "02 aug. 2026",
+        "competitie": "League Cup, Premier, Group B",
+        "echipaGazda": "Hapoel Jerusalem",
+        "echipaOaspete": "Maccabi Petach Tikva",
+        "scor": "1 - 0",
+        "minuteJucate": 90,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16362398,
+        "data": "25 iul. 2026",
+        "competitie": "League Cup, Premier, Group B",
+        "echipaGazda": "Maccabi Netanya",
+        "echipaOaspete": "Hapoel Jerusalem",
+        "scor": "3 - 1",
+        "minuteJucate": 90,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16503854,
+        "data": "13 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Hapoel Jerusalem",
+        "echipaOaspete": "Maccabi Yafo Kabilyo",
+        "scor": "4 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16005539,
+        "data": "18 mai 2026",
+        "competitie": "Premier League, Relegation Round",
+        "echipaGazda": "Maccabi Bney Reine",
+        "echipaOaspete": "Maccabi Netanya",
+        "scor": "1 - 4",
+        "minuteJucate": 63,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16005538,
+        "data": "13 mai 2026",
+        "competitie": "Premier League, Relegation Round",
+        "echipaGazda": "Ironi Dorot Tiberias",
+        "echipaOaspete": "Maccabi Bney Reine",
+        "scor": "1 - 0",
+        "minuteJucate": 90,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Vlad Răileanu",
+    "sofaScoreId": 1124044,
+    "rezumat3Luni": {
+      "totalMeciuri": 11,
+      "totalMinute": 279,
+      "medieNota": "6.73",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585678,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Dacia Buiucani",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "0 - 4",
+        "minuteJucate": 27,
+        "nota": "7.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16351426,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Noah",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16589028,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Politehnica",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "0 - 2",
+        "minuteJucate": 70,
+        "nota": "7.2",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16351124,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Noah",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484972,
+        "data": "18 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Real Sireti",
+        "scor": "1 - 1",
+        "minuteJucate": 7,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411015,
+        "data": "12 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "Sheriff Tiraspol",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "4 - 2",
+        "minuteJucate": 20,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363392,
+        "data": "05 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Bălți",
+        "scor": "3 - 0",
+        "minuteJucate": 47,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363385,
+        "data": "27 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Milsami Orhei",
+        "echipaOaspete": "FC Zimbru Chişinău",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090455,
+        "data": "24 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Polissya Zhytomyr",
+        "echipaOaspete": "Rukh Lviv",
+        "scor": "2 - 0",
+        "minuteJucate": 47,
+        "nota": "6.3",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14090447,
+        "data": "17 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Rukh Lviv",
+        "echipaOaspete": "Oleksandria",
+        "scor": "1 - 3",
+        "minuteJucate": 49,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14330930,
+        "data": "14 mai 2026",
+        "competitie": "Premier League",
+        "echipaGazda": "Kudrivka",
+        "echipaOaspete": "Rukh Lviv",
+        "scor": "2 - 1",
+        "minuteJucate": 12,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Artur Crăciun",
+    "sofaScoreId": 872821,
+    "rezumat3Luni": {
+      "totalMeciuri": 5,
+      "totalMinute": 376,
+      "medieNota": "6.62",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16367384,
+        "data": "31 iul. 2026",
+        "competitie": "1. Liga",
+        "echipaGazda": "ŁKS Łódź",
+        "echipaOaspete": "Polonia Bytom",
+        "scor": "2 - 1",
+        "minuteJucate": 83,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16366589,
+        "data": "25 iul. 2026",
+        "competitie": "1. Liga",
+        "echipaGazda": "Pogoń Siedlce",
+        "echipaOaspete": "ŁKS Łódź",
+        "scor": "1 - 1",
+        "minuteJucate": 90,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14462163,
+        "data": "24 mai 2026",
+        "competitie": "1. Liga",
+        "echipaGazda": "ŁKS Łódź",
+        "echipaOaspete": "Górnik Łęczna",
+        "scor": "3 - 1",
+        "minuteJucate": 23,
+        "nota": "6.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 14462165,
+        "data": "18 mai 2026",
+        "competitie": "1. Liga",
+        "echipaGazda": "Puszcza Niepołomice",
+        "echipaOaspete": "ŁKS Łódź",
+        "scor": "1 - 0",
+        "minuteJucate": 90,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16029664,
+        "data": "11 mai 2026",
+        "competitie": "1. Liga",
+        "echipaGazda": "Śląsk Wrocław",
+        "echipaOaspete": "ŁKS Łódź",
+        "scor": "2 - 2",
+        "minuteJucate": 90,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Nichita Moțpan",
+    "sofaScoreId": 1123596,
+    "rezumat3Luni": {
+      "totalMeciuri": 4,
+      "totalMinute": 180,
+      "medieNota": "N/A",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16490970,
+        "data": "02 aug. 2026",
+        "competitie": "First League",
+        "echipaGazda": "SKA-Khabarovsk",
+        "echipaOaspete": "Ural Yekaterinburg",
+        "scor": "0 - 3",
+        "minuteJucate": 90,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16490948,
+        "data": "26 iul. 2026",
+        "competitie": "First League",
+        "echipaGazda": "FC Ufa",
+        "echipaOaspete": "SKA-Khabarovsk",
+        "scor": "1 - 0",
+        "minuteJucate": 90,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16490940,
+        "data": "20 iul. 2026",
+        "competitie": "First League",
+        "echipaGazda": "Rotor Volgograd",
+        "echipaOaspete": "SKA-Khabarovsk",
+        "scor": "1 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16062980,
+        "data": "16 mai 2026",
+        "competitie": "First League",
+        "echipaGazda": "Volga Ulyanovsk",
+        "echipaOaspete": "Fakel Voronezh",
+        "scor": "0 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Iurie Iovu",
+    "sofaScoreId": 1009830,
+    "rezumat3Luni": {
+      "totalMeciuri": 7,
+      "totalMinute": 208,
+      "medieNota": "6.70",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16361999,
+        "data": "31 iul. 2026",
+        "competitie": "Scottish Premiership",
+        "echipaGazda": "Dundee United",
+        "echipaOaspete": "Rangers",
+        "scor": "1 - 1",
+        "minuteJucate": 28,
+        "nota": "6.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16455894,
+        "data": "25 iul. 2026",
+        "competitie": "Club Friendly Games",
+        "echipaGazda": "Salford City",
+        "echipaOaspete": "Dundee United",
+        "scor": "3 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264467,
+        "data": "21 iul. 2026",
+        "competitie": "League Cup, Group B",
+        "echipaGazda": "Dundee United",
+        "echipaOaspete": "The Spartans FC",
+        "scor": "4 - 0",
+        "minuteJucate": 90,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264464,
+        "data": "18 iul. 2026",
+        "competitie": "League Cup, Group B",
+        "echipaGazda": "Dundee United",
+        "echipaOaspete": "Arbroath",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264461,
+        "data": "14 iul. 2026",
+        "competitie": "League Cup, Group B",
+        "echipaGazda": "Montrose",
+        "echipaOaspete": "Dundee United",
+        "scor": "1 - 0",
+        "minuteJucate": 90,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16264462,
+        "data": "11 iul. 2026",
+        "competitie": "League Cup, Group B",
+        "echipaGazda": "Stirling Albion",
+        "echipaOaspete": "Dundee United",
+        "scor": "0 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15981449,
+        "data": "12 mai 2026",
+        "competitie": "Scottish Premiership, Relegation Round",
+        "echipaGazda": "Dundee United",
+        "echipaOaspete": "Livingston",
+        "scor": "0 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Ilie Botnari",
+    "sofaScoreId": 1124026,
+    "rezumat3Luni": {
+      "totalMeciuri": 11,
+      "totalMinute": 227,
+      "medieNota": "6.63",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 46,
+        "nota": "6.1",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 33,
+        "nota": "6.9",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 65,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525824,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "0 - 0",
+        "minuteJucate": 83,
+        "nota": "7.1",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  },
+  {
+    "nume": "Mihai Lupan",
+    "sofaScoreId": 1388127,
+    "rezumat3Luni": {
+      "totalMeciuri": 13,
+      "totalMinute": 435,
+      "medieNota": "6.19",
+      "totalGoluri": 0,
+      "totalPaseGol": 0
+    },
+    "istoricMeciuri": [
+      {
+        "meciId": 16585672,
+        "data": "02 aug. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Politehnica",
+        "scor": "3 - 1",
+        "minuteJucate": 75,
+        "nota": "6.8",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16462270,
+        "data": "30 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FK Borac Banja Luka",
+        "scor": "3 - 3",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16585674,
+        "data": "26 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Real Sireti",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "0 - 0",
+        "minuteJucate": 63,
+        "nota": "6.0",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16357196,
+        "data": "23 iul. 2026",
+        "competitie": "UEFA Conference League, Qualification",
+        "echipaGazda": "FK Borac Banja Luka",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16484973,
+        "data": "19 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Sheriff Tiraspol",
+        "scor": "2 - 3",
+        "minuteJucate": 62,
+        "nota": "6.4",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343040,
+        "data": "15 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "KF Egnatia",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "6 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16411016,
+        "data": "11 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Bălți",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 79,
+        "nota": "5.6",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16343033,
+        "data": "08 iul. 2026",
+        "competitie": "UEFA Champions League, Qualification",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "KF Egnatia",
+        "scor": "1 - 1",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363389,
+        "data": "04 iul. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "FC Milsami Orhei",
+        "scor": "5 - 0",
+        "minuteJucate": 68,
+        "nota": "5.7",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16363387,
+        "data": "28 iun. 2026",
+        "competitie": "Super Liga",
+        "echipaGazda": "FC Petrocub Hîncesti",
+        "echipaOaspete": "Dacia Buiucani",
+        "scor": "2 - 1",
+        "minuteJucate": 50,
+        "nota": "6.5",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16288568,
+        "data": "09 iun. 2026",
+        "competitie": "U21 Friendly Games",
+        "echipaGazda": "Moldova U21",
+        "echipaOaspete": "Georgia U21",
+        "scor": "3 - 2",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 16260138,
+        "data": "04 iun. 2026",
+        "competitie": "U21 Friendly Games",
+        "echipaGazda": "Moldova U21",
+        "echipaOaspete": "Malta U21",
+        "scor": "3 - 0",
+        "minuteJucate": 0,
+        "nota": "N/A",
+        "goluri": 0,
+        "paseGol": 0
+      },
+      {
+        "meciId": 15525825,
+        "data": "17 mai 2026",
+        "competitie": "Super Liga, Championship Round",
+        "echipaGazda": "FC Zimbru Chişinău",
+        "echipaOaspete": "FC Petrocub Hîncesti",
+        "scor": "1 - 1",
+        "minuteJucate": 38,
+        "nota": "6.3",
+        "goluri": 0,
+        "paseGol": 0
+      }
+    ]
+  }
+]

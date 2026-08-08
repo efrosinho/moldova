@@ -1,0 +1,366 @@
+[
+  {
+    "nume": "Petru Popescu",
+    "pozitie": "ST",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "UEFA Conference League, Qualification",
+      "partida": "FC Petrocub Hîncesti 3 - 3 FK Borac Banja Luka",
+      "data": "30 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Alexandru Boiciuc",
+    "pozitie": "ST",
+    "club": "FC Bihor Oradea",
+    "ultimulMeci": {
+      "competitie": "Club Friendly Games",
+      "partida": "Kety Emmi Bistrica 0 - 4 FC Bihor Oradea",
+      "data": "14 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Rotaru Nicolae",
+    "pozitie": "ST",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "Super Liga",
+      "partida": "FC Petrocub Hîncesti 3 - 1 FC Politehnica",
+      "data": "2 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Sergiu Perciun",
+    "pozitie": "MC",
+    "club": "Ascoli",
+    "ultimulMeci": {
+      "competitie": "Club Friendly Games",
+      "partida": "Ascoli 1 - 2 Lazio",
+      "data": "2 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Vadim Rață",
+    "pozitie": "MC, DM",
+    "club": "FC Argeș Pitești",
+    "ultimulMeci": {
+      "competitie": "Superliga",
+      "partida": "FC Argeș Pitești 1 - 0 FK Csíkszereda Miercurea Ciuc",
+      "data": "31 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Ştefan Bodişteanu",
+    "pozitie": "LW",
+    "club": "FC Botoșani",
+    "ultimulMeci": {
+      "competitie": "Superliga",
+      "partida": "FC Universitatea Cluj 2 - 1 FC Botoșani",
+      "data": "3 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Victor Stina",
+    "pozitie": "AM, LW",
+    "club": "FC Zimbru Chişinău",
+    "ultimulMeci": {
+      "competitie": "UEFA Conference League, Qualification",
+      "partida": "FC Noah 2 - 1 FC Zimbru Chişinău",
+      "data": "30 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Danila Forov",
+    "pozitie": "DR",
+    "club": "Sheriff Tiraspol",
+    "ultimulMeci": {
+      "competitie": "Super Liga",
+      "partida": "FC Bălți 1 - 5 Sheriff Tiraspol",
+      "data": "2 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Victor Bogaciuc",
+    "pozitie": "MC",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "Super Liga",
+      "partida": "FC Bălți 1 - 1 FC Petrocub Hîncesti",
+      "data": "11 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Teodor Lungu",
+    "pozitie": "DM, MC",
+    "club": "SC Oțelul Galați",
+    "ultimulMeci": {
+      "competitie": "Superliga",
+      "partida": "SC Oțelul Galați 1 - 1 FC Dinamo București",
+      "data": "31 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Dan Pușcaș",
+    "pozitie": "ML",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "Super Liga",
+      "partida": "FC Petrocub Hîncesti 3 - 1 FC Politehnica",
+      "data": "2 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Ion Cărăruș",
+    "pozitie": "DM, MC",
+    "club": "FC Corvinul Hunedoara",
+    "ultimulMeci": {
+      "competitie": "Superliga",
+      "partida": "FCV Farul Constanța 2 - 0 FC Corvinul Hunedoara",
+      "data": "25 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Vladimir Fratea",
+    "pozitie": "Mijlocaș",
+    "club": "Sheriff Tiraspol",
+    "ultimulMeci": {
+      "competitie": "Regionalliga West",
+      "partida": "KFC Uerdingen 05 2 - 2 1. FC Köln II U23",
+      "data": "29 ian. 2022",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Daniel Dumbrăvanu",
+    "pozitie": "DC",
+    "club": "FC Voluntari",
+    "ultimulMeci": {
+      "competitie": "Superliga",
+      "partida": "FC Voluntari 1 - 0 UTA Arad",
+      "data": "1 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Vladislav Baboglo",
+    "pozitie": "DC",
+    "club": "Karpaty Lviv",
+    "ultimulMeci": {
+      "competitie": "Premier League",
+      "partida": "FC Kryvbas Kryvyi Rih 1 - 4 Karpaty Lviv",
+      "data": "1 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Stephan Negru",
+    "pozitie": "DC, DR",
+    "club": "Swindon Town",
+    "ultimulMeci": {
+      "competitie": "Club Friendly Games",
+      "partida": "Swindon Town 2 - 1 Leyton Orient",
+      "data": "28 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Mihail Gherasimencov",
+    "pozitie": "DL",
+    "club": "Vancouver Whitecaps",
+    "ultimulMeci": {
+      "competitie": "MLS",
+      "partida": "Minnesota United 0 - 0 Vancouver Whitecaps",
+      "data": "26 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Ioan-Calin Revenco",
+    "pozitie": "DR, MR",
+    "club": "1. FC Tatran Prešov",
+    "ultimulMeci": {
+      "competitie": "Club Friendly Games",
+      "partida": "Dukla Banská Bystrica 0 - 0 1. FC Tatran Prešov",
+      "data": "24 iun. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Mihail Stefan",
+    "pozitie": "DC",
+    "club": "Dinamo Samarqand",
+    "ultimulMeci": {
+      "competitie": "Super League",
+      "partida": "Dinamo Samarqand 0 - 0 Neftchi Fergana",
+      "data": "3 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Sergiu Plătică",
+    "pozitie": "DL, DC, ML",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "Super Liga",
+      "partida": "FC Petrocub Hîncesti 3 - 1 FC Politehnica",
+      "data": "2 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Ion Borș",
+    "pozitie": "DC, DR",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "UEFA Champions League, Qualification",
+      "partida": "KF Egnatia 6 - 1 FC Petrocub Hîncesti",
+      "data": "15 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Daniel Tonica",
+    "pozitie": "DC",
+    "club": "Torino U20",
+    "ultimulMeci": {
+      "competitie": "U21 Friendly Games",
+      "partida": "Moldova U21 3 - 0 Malta U21",
+      "data": "4 iun. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Catalin Cucos",
+    "pozitie": "DC",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "UEFA Conference League, Qualification",
+      "partida": "FC Petrocub Hîncesti 3 - 3 FK Borac Banja Luka",
+      "data": "30 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Cristian Avram",
+    "pozitie": "GK",
+    "club": "FC Petrocub Hîncești",
+    "ultimulMeci": {
+      "competitie": "UEFA Conference League, Qualification",
+      "partida": "FC Petrocub Hîncesti 3 - 3 FK Borac Banja Luka",
+      "data": "30 iul. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Andrei Cojuhar",
+    "pozitie": "GK",
+    "club": "Asia Talas",
+    "ultimulMeci": {
+      "competitie": "Int. Friendly Games",
+      "partida": "Armenia 1 - 1 Moldova",
+      "data": "9 iun. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  },
+  {
+    "nume": "Emil Tîmbur",
+    "pozitie": "GK",
+    "club": "Sheriff Tiraspol",
+    "ultimulMeci": {
+      "competitie": "Super Liga",
+      "partida": "FC Bălți 1 - 5 Sheriff Tiraspol",
+      "data": "2 aug. 2026",
+      "minute": 0,
+      "nota": "N/A",
+      "goluri": 0,
+      "paseGol": 0
+    }
+  }
+]
